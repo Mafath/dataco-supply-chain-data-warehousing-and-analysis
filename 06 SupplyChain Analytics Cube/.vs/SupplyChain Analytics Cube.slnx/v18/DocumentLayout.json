@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|solutionrelative:Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Product.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|solutionrelative:Dim Product.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|solutionrelative:Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\DWBI DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|solutionrelative:DWBI DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\DWBI DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6DA53F3C-B0A9-8943-AE79-4A61FB6F94F6}|SupplyChain Analytics Cube.dwproj|solutionrelative:DWBI DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dim Date.dim [Design]",
+              "DocumentMoniker": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Date.dim",
+              "RelativeDocumentMoniker": "Dim Date.dim",
+              "ToolTip": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Date.dim [Design]",
+              "RelativeToolTip": "Dim Date.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-02T08:54:33.425Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dim Customer.dim [Design]",
+              "DocumentMoniker": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Customer.dim",
+              "RelativeDocumentMoniker": "Dim Customer.dim",
+              "ToolTip": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Customer.dim [Design]",
+              "RelativeToolTip": "Dim Customer.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-02T08:54:29.961Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DWBI DW.cube [Design]",
+              "DocumentMoniker": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\DWBI DW.cube",
+              "RelativeDocumentMoniker": "DWBI DW.cube",
+              "ToolTip": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\DWBI DW.cube [Design]",
+              "RelativeToolTip": "DWBI DW.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-02T08:00:05.162Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dim Product.dim [Design]",
+              "DocumentMoniker": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Product.dim",
+              "RelativeDocumentMoniker": "Dim Product.dim",
+              "ToolTip": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\Dim Product.dim [Design]",
+              "RelativeToolTip": "Dim Product.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-02T08:54:37.369Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DWBI DW.dsv [Design]",
+              "DocumentMoniker": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\DWBI DW.dsv",
+              "RelativeDocumentMoniker": "DWBI DW.dsv",
+              "ToolTip": "D:\\CODE FOLDERS\\DataCoSupplyChain-Data Warehousing\\SupplyChain Analytics Cube\\DWBI DW.dsv [Design]",
+              "RelativeToolTip": "DWBI DW.dsv [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-01T23:19:00.608Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
